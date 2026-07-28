@@ -1,4 +1,4 @@
-name: My First Workflow
+name: Fail Job Demo
 
 on:
   push:
@@ -6,18 +6,23 @@ on:
       - main
 
 jobs:
-  hello-job:
+  fail-demo:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Print Hello
-        run: echo "Hello from GitHub Actions!"
+      - name: Print Start Message
+        run: echo "Workflow started..."
 
-      - name: Print Date
-        run: date
+      - name: Show Current Directory
+        run: pwd
 
-      - name: List Files
-        run: ls -la
+      - name: Force Job Failure
+        run: |
+          echo "This step will fail."
+          exit 1
+
+      - name: This Step Will Be Skipped
+        run: echo "You will never see this."
