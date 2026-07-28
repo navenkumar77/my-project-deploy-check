@@ -22,7 +22,7 @@ jobs:
       - name: Force Job Failure
         run: |
           echo "This step will fail."
-          exit 1
+        
 
       - name: This Step Will Be Skipped
         run: echo "You will never see this."
