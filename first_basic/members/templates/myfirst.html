@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Members Page</title>                 
+</head>
+<body>
+    <h1>Welcome to the Members Page!</h1>
+    <p>This is where you can find information about our members.</p>
+
+  {% for x in members %}
+    <h2>{{ x.firstName }} {{ x.lastname }}</h2>
+    <p>Age: {{ x.age }}</p>
+    <p>Phone: {{ x.phone }}</p>
+    <p>Date of Joining: {{ x.date_of_joining }}</p>
+    <p>Details: <a href="/members/{{ x.id }}/">View details</a></p>
+  {% empty %}
+    <p>No members found.</p>
+  {% endfor %}
+</body>
+</html>

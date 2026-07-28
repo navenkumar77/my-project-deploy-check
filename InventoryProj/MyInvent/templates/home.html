@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+{%  block title %}Home page Check{% endblock %}
+{% block content %}
+<h1>Welcome to the Home Page</h1>
+<p>This is the home page of our Django application.</p>
+<div class="jumbotron">
+    <p>Welcome to Inventory Management System</p>
+    <h1>Use Navbar toggle to add or show products</h1>
+</div>
+
+
+<a href="{% url 'create_product' %}" class="btn btn-primary">Add Product</a>
+<a href="{% url 'product_list' %}" class="btn btn-secondary">View Products</a>
+{% endblock  %}

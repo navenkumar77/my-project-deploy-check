@@ -1,0 +1,16 @@
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protected Page</title>
+
+</head>
+<body>
+    <h1>Protected Page</h1>
+    <p>This page is protected and can only be accessed by authenticated users.</p>
+    <p>Welcome, {{ user.username }}! You have successfully accessed the protected page.</p>
+    <a href="{% url 'home' %}">Return to Home Page</a>
+</body>
+</html>

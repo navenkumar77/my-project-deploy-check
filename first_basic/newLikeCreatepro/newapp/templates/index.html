@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+{% load static %}
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour List</title>    
+    <link rel="stylesheet" href="{% static 'styles/main.css' %}"/>
+    <script src="{% static 'js/test.js' %}"></script>
+</head>
+<body>
+    <h1>Welcome to the Tour List!</h1>
+    <p>This is where you can find information about our tours.</p>
+<img src="{% static 'images/dj.jpeg' %}" alt="Django Image" width="200" height="200">
+  {% for x in to1 %}
+    <h2>{{ x.name }}</h2>
+    <p>Location: {{ x.age }}</p>
+    <p>Price: {{ x.place }}</p>
+   
+  {% empty %}
+    <p>No tours found.</p>
+  {% endfor %}
+</html>
+
